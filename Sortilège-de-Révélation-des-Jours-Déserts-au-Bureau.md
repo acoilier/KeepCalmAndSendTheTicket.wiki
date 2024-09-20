@@ -3,13 +3,13 @@ Dans ce rituel aux origines mystérieuses, vous apprendrez à invoquer le savoir
 
 # Étapes du Rituel
 ### ÉTAPE 1 : Chuchoter la Demande des Anciens
-Formule : "Ô gardiens des horaires, révélez-moi le vide des âmes errantes !"
+Formule : *"Ô gardiens des horaires, révélez-moi le vide des âmes errantes !"*
 
 ### ÉTAPE 2 : Invoquer les Ombres des Plannings Cachés
-Formule : "Par les calendriers scellés, que les absences m'apparaissent, jour après jour."
+Formule : *"Par les calendriers scellés, que les absences m'apparaissent, jour après jour."*
 
 ### ÉTAPE 3 : Appliquer le Sceau du Silence Bureaucratique
-Formule : "Que les bureaux se vident, et que la paix règne sans fin !"
+Formule : *"Que les bureaux se vident, et que la paix règne sans fin !"*
 
 # Conclusion
 Félicitations, vous détenez désormais le pouvoir de planifier vos journées de tranquillité ! Mais attention, ce sort est aussi capricieux que les présences en réunion. Ce qui semblait être une journée déserte peut soudainement se remplir d’apparitions imprévues, invoquées par un collègue oublié ou par une réunion impromptue sortie de nulle part.
