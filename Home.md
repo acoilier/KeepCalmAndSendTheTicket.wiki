@@ -2,7 +2,7 @@
 
 Bienvenue dans le Grimoire des Savoirs Égarés, un recueil d'incantations techniques glanées au fil de mes péripéties au cœur des arcanes de l'informatique. Ces formules secrètes, subtilisées à "celui dont on ne doit pas prononcer le nom", sont conçues pour faciliter la vie des praticiens de l'IT, qu'ils soient sorciers du code ou enchanteurs des systèmes.
 
-Dans ces pages, vous découvrirez des rituels pour invoquer des clusters Kubernetes, envoûter votre statut sur Teams pour gagner en tranquillité, et même des sorts pour générer une documentation technique avec aisance. Chaque incantation est un outil puissant, destiné à transformer les tâches ardues en simples formalités magiques.
+Dans ces pages, vous découvrirez des rituels pour invoquer des clusters Kubernetes, envoûter votre statut sur Teams pour gagner en tranquillité, et même des sorts pour générer une documentation technique avec aisance. Chaque incantation est un outil puissant, destiné à transformer les tâches ardues en simples formalités incantatoire.
 
 Que vous soyez un admin aguerri ou un apprenti sorcier, préparez-vous à maîtriser ces savoirs et à les appliquer pour dominer les défis technologiques qui se dressent sur votre chemin. Plongez dans l'univers fascinant de ces incantations et libérez votre potentiel !
 
