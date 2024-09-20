@@ -9,7 +9,7 @@ Que vous soyez un admin aguerri ou un apprenti sorcier, préparez-vous à maîtr
 1. [Rituel d'Invocation du Cluster Kubernetes](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-d'Invocation-du-Cluster-Kubernetes)
 2. [Envoûtement du Statut Teams : 'Occupé' pour l'éternité'](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Envo%C3%BBtement-du-Statut-Teams-:-'Occup%C3%A9'-pour-l'%C3%A9ternit%C3%A9)
 3. [Sortilège d'Écriture Automatique de Documentation Technique](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Sortil%C3%A8ge-d'%C3%89criture-Automatique-de-Documentation-Technique)
-4. [Rituel d'Invocation des Serviteurs de Linux](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-d'Invocation-des-Serveurs-Linux)
+4. [Rituel d'Invocation des Serveurs Linux](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-d'Invocation-des-Serveurs-Linux)
 5. [Envoûtement de Déploiement des Entités Windows](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Envo%C3%BBtement-de-D%C3%A9ploiement-des-Entit%C3%A9s-Windows)
 6. [Sortilège de Révélation des Jours Déserts au Bureau](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Sortil%C3%A8ge-de-R%C3%A9v%C3%A9lation-des-Jours-D%C3%A9serts-au-Bureau)
 7. [Évocation des Logs Cachés du Réseau NSX](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/%C3%89vocation-des-Logs-Cach%C3%A9s-du-R%C3%A9seau-NSX)
