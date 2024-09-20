@@ -9,7 +9,7 @@ Que vous soyez un admin aguerri ou un apprenti sorcier, préparez-vous à maîtr
 1. [Rituel d'Invocation du Cluster Kubernetes](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-d'Invocation-du-Cluster-Kubernetes)
 2. [Envoûtement du Statut Teams : 'Occupé' pour l'éternité'](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Envo%C3%BBtement-du-Statut-Teams-:-'Occup%C3%A9'-pour-l'%C3%A9ternit%C3%A9)
 3. Sortilège d'Écriture Automatique de Documentation Technique 
-4. Rituel d'Invocation des Serviteurs de Linux
+4. [Rituel d'Invocation des Serviteurs de Linux](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-d'Invocation-des-Serveurs-Linux)
 5. Envoûtement de Déploiement des Entités Windows
 6. Sortilège de Révélation des Jours Déserts au Bureau
 7. Évocation des Logs Cachés du Réseau NSX
