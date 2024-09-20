@@ -1,3 +1,5 @@
+> ⚠️ Attention : Ce sort puissant ne peut être inversé.
+
 # Introduction
 Dans ce rituel mystérieux, nous allons revêtir votre statut Teams du charme ultime qui vous protégera des interruptions indésirables. Grâce à cette incantation, vous pourrez travailler en paix, laissant les intrus dans l'ignorance de votre véritable disponibilité. Préparez-vous à envoûter votre présence !
 
