@@ -13,4 +13,4 @@ Que vous soyez un admin aguerri ou un apprenti sorcier, préparez-vous à maîtr
 5. [Envoûtement de Déploiement des Entités Windows](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Envo%C3%BBtement-de-D%C3%A9ploiement-des-Entit%C3%A9s-Windows)
 6. [Sortilège de Révélation des Jours Déserts au Bureau](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Sortil%C3%A8ge-de-R%C3%A9v%C3%A9lation-des-Jours-D%C3%A9serts-au-Bureau)
 7. [Évocation des Logs Cachés du Réseau NSX](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/%C3%89vocation-des-Logs-Cach%C3%A9s-du-R%C3%A9seau-NSX)
-8. [Rituel de Restauration d'une Sauvegarde Mythique]()
+8. [Rituel de Restauration d'une Sauvegarde Mythique](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-de-Restauration-d'une-Sauvegarde-Mythique)
