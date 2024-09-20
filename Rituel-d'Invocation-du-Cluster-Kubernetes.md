@@ -7,7 +7,7 @@ Avec un murmure envoûtant, prononcez :
 Portalus Kubernetis!
 ```
 ### ÉTAPE 2 : Conjuration des Gardiens des Nœuds
-Levez votre baguette et invoquez :
+Levez votre les gras vers les cieux et invoquez : (Parce que c'est notre projet)
 ```txt
 Que les nœuds s'unissent sous ma volonté!
 ```
