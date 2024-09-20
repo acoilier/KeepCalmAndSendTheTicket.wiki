@@ -1,4 +1,4 @@
-# Grimoire des Savoirs Égarés
+# Grimoire des Savoirs Bien Gardés
 
 Bienvenue dans le Grimoire des Savoirs Égarés, un recueil d'incantations techniques glanées au fil de mes péripéties au cœur des arcanes de l'informatique. Ces formules secrètes, subtilisées à "celui dont on ne doit pas prononcer le nom", sont conçues pour faciliter la vie des praticiens de l'IT, qu'ils soient sorciers du code ou enchanteurs des systèmes.
 
