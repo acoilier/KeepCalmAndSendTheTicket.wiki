@@ -14,5 +14,6 @@ Que vous soyez un admin aguerri ou un apprenti sorcier, préparez-vous à maîtr
 6. [Sortilège de Révélation des Jours Déserts au Bureau](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Sortil%C3%A8ge-de-R%C3%A9v%C3%A9lation-des-Jours-D%C3%A9serts-au-Bureau)
 7. [Évocation des Logs Cachés du Réseau NSX](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/%C3%89vocation-des-Logs-Cach%C3%A9s-du-R%C3%A9seau-NSX)
 8. [Rituel de Restauration d'une Sauvegarde Mythique](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-de-Restauration-d'une-Sauvegarde-Mythique)
+9. [Sortilège de Renouvellement de la Certification ISO27001]()
   
 Que ces savoirs égarés vous guident, mais souvenez-vous : un grand pouvoir implique de grandes responsabilités. Utilisez ces incantations avec sagesse, car la magie peut être capricieuse, et une erreur pourrait bien vous plonger dans des abîmes de tickets sans fin...
