@@ -1,5 +1,5 @@
 # Introduction
-Parfois, même les plus valeureux des sorciers se retrouvent confrontés à la sombre tâche de déployer des serviteurs Windows. Ce rituel, bien que rempli de mystères insondables et d’échecs inopinés, reste une étape incontournable pour ceux qui osent braver l’imprévisible. Préparez vos sorts et vos correctifs, car cette incantation est instable... un peu comme Windows lui-même.
+Parfois, même les plus valeureux des sorciers se retrouvent confrontés à la sombre tâche de déployer des serviteurs Windows. Ce rituel, bien que rempli de mystères insondables et d’échecs inopinés, reste une étape incontournable pour ceux qui osent braver l’imprévisible. Préparez vos sorts et vos correctifs, car cette incantation est instable... A l'image d'un OS peu recommandable.
 
 # Étapes du Rituel
 ### ÉTAPE 1 : L'Invocation de l'Incertitude
