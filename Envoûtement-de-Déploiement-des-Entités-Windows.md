@@ -9,7 +9,7 @@ Formule : *"Que le souffle du hasard guide ce déploiement chaotique !"*
 Formule : *"Par le pouvoir des patches et des reboot, que ce système fonctionne… temporairement !"*
 
 ### ÉTAPE 3 : L’Enchaînement du Serveur à Sa Destinée
-Formule : *"Que les Crowdstrike restent dans l'ombre, et que l’illusion d’efficacité persiste jusqu’à demain !"*
+Formule : *"Que Crowdstrike restent dans l'ombre, et que l’illusion d’efficacité persiste jusqu’à demain !"*
 
 # Conclusion
 Bravo, vous avez réussi à déployer un serveur Windows ! Ou plutôt, vous avez temporairement réussi à le maintenir en place, car n'oublions pas que l'ultime épreuve reste à venir : les mises à jour. Ces mystères numériques, aussi prévisibles qu'une potion mal dosée, surgissent à tout moment pour briser le fragile équilibre que vous avez mis tant de soin à instaurer. Une minute, tout fonctionne parfaitement, et l’instant d’après, une mise à jour vient vous rappeler pourquoi on parle de « panne magique ».
