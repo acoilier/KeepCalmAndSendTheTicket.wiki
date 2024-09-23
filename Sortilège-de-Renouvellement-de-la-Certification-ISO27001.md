@@ -13,4 +13,4 @@ Formule : "Par l’éclat de mes procédures, que les auditeurs soient aveuglés
 Formule : "Par les chiffres gonflés et les rapports flatteurs, que nos défenses apparaissent invincibles!"
 
 # Conclusion
-Le rituel terminé, l'illusion d'une sécurité sans faille règne en maître. Pourtant, derrière ces enchantements, le Système d’Information reste inchangé. Mais qu’importe : l'auditeur est parti satisfait, et le certificat est renouvelé pour une année de plus. N'oubliez pas : ce sort n'offre pas de protection réelle... mais il impressionne, et c'est bien tout ce qu'il faut !
+Le rituel terminé, l'illusion d'une sécurité sans faille règne en maître. Pourtant, derrière ces enchantements, le Système d’Information reste inchangé. Mais qu’importe : l'auditeur est parti satisfait, et le certificat est renouvelé pour une année de plus. N'oubliez pas : ce sort n'offre pas de protection réelle... Il impressionne, et c'est bien tout ce qu'il faut !
