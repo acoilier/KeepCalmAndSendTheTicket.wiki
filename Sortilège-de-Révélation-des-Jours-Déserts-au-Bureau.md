@@ -1,6 +1,9 @@
 # Introduction
 Dans ce rituel aux origines mystérieuses, vous apprendrez à invoquer le savoir caché des jours déserts. Ces jours bénis, où le bureau se transforme en sanctuaire de paix, sans interruptions inutiles ni réunions impromptues. Grâce à ce sortilège, vous saurez exactement quand poser vos affaires pour profiter du silence…
 
+## Mise en garde :
+Attention à l'utilisation excessive de ce sort ! Les rumeurs disent qu'il peut provoquer des journées nuageuses à répétition. Invoquez-le avec parcimonie, pensez aux autres !
+
 # Étapes du Rituel
 ### ÉTAPE 1 : Chuchoter la Demande des Anciens
 Formule : *"Ô gardiens des horaires, révélez-moi le vide des âmes errantes !"*
