@@ -1,5 +1,5 @@
 # Introduction
-Les logs du réseau NSX sont comme des trésors enfouis sous des couches de dédales numériques. Ils sont là, attendant patiemment d'être découverts, mais leur emplacement est si bien dissimulé que seule une poignée d'initiés a réussi à les atteindre. Ce rituel vous guidera à travers les méandres de NSX pour révéler ces précieux fichiers. Attention, ce n'est pas la compréhension qui est le véritable défi ici... c'est la quête pour les dénicher.
+Les logs du réseau NSX sont comme des trésors enfouis sous des couches de dédales numériques. Ils sont là, attendant patiemment d'être découverts, mais leur emplacement est si bien dissimulé que seule une poignée d'initiés a réussi à les atteindre. Ce rituel vous guidera à travers les méandres de NSX pour révéler ces précieux fichiers.
 
 # Étapes du Rituel
 ### ÉTAPE 1 : Invoquer le Guide des Chemins Obscurs
