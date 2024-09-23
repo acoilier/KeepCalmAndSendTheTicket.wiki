@@ -15,6 +15,6 @@ Formule : *"Par les calendriers scellés, que les absences m'apparaissent, jour 
 Formule : *"Que les bureaux se vident, et que la paix règne sans fin !"*
 
 # Conclusion
-Félicitations, vous détenez désormais le pouvoir de planifier vos journées de tranquillité ! Mais attention, ce sort est aussi capricieux que les présences en réunion. Ce qui semblait être une journée déserte peut soudainement se remplir d’apparitions imprévues, invoquées par un collègue oublié ou par une réunion impromptue sortie de nulle part.
+Bravo, vous avez entre vos mains le secret pour orchestrer vos journées en toute quiétude ! Gardez cependant à l'esprit que ce sort est aussi imprévisible que les agendas partagés. Une journée qui promet le silence peut rapidement se peupler d’apparitions inattendues, appelées par des urgences de dernière minute ou des collègues en quête de réconfort.
 
 Heureusement, ce sortilège vous aidera à contourner les foules et à savourer ces précieuses heures où personne ne viendra troubler votre paix. Que la salle de pause reste silencieuse, et que le clavier soit votre seul compagnon !
