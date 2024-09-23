@@ -1,5 +1,5 @@
 # Introduction
-Dans ce rituel aux origines mystérieuses, vous apprendrez à invoquer le savoir caché des jours déserts. Ces jours bénis, où le bureau se transforme en sanctuaire de paix, sans interruptions inutiles ni réunions impromptues. Grâce à ce sortilège, vous saurez exactement quand poser vos affaires pour profiter du silence… et de la machine à café vide.
+Dans ce rituel aux origines mystérieuses, vous apprendrez à invoquer le savoir caché des jours déserts. Ces jours bénis, où le bureau se transforme en sanctuaire de paix, sans interruptions inutiles ni réunions impromptues. Grâce à ce sortilège, vous saurez exactement quand poser vos affaires pour profiter du silence…
 
 # Étapes du Rituel
 ### ÉTAPE 1 : Chuchoter la Demande des Anciens
