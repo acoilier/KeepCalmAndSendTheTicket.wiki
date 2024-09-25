@@ -7,7 +7,7 @@ Dans ces pages, vous découvrirez des rituels pour invoquer des clusters Kuberne
 Que vous soyez un admin aguerri ou un apprenti sorcier, préparez-vous à maîtriser ces savoirs et à les appliquer pour dominer les défis technologiques qui se dressent sur votre chemin. Plongez dans l'univers fascinant de ces incantations et libérez votre potentiel !
 
 1. [Rituel d'Invocation du Cluster Kubernetes](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-d'Invocation-du-Cluster-Kubernetes)
-2. [Envoûtement du Statut Teams : 'Occupé' pour l'éternité'](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Envo%C3%BBtement-du-Statut-Teams-:-'Occup%C3%A9'-pour-l'%C3%A9ternit%C3%A9)
+2. [Envoûtement du Statut Teams : 'Occupé' pour l'éternité'](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Envo%C3%BBtement-du-Statut-Teams-:-'Ne pas déranger'-pour-l'%C3%A9ternit%C3%A9)
 3. [Sortilège d'Écriture Automatique de Documentation Technique](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Sortil%C3%A8ge-d'%C3%89criture-Automatique-de-Documentation-Technique)
 4. [Rituel d'Invocation des Serveurs Linux](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Rituel-d'Invocation-des-Serveurs-Linux)
 5. [Envoûtement de Déploiement des Entités Windows](https://github.com/acoilier/KeepCalmAndSendTheTicket/wiki/Envo%C3%BBtement-de-D%C3%A9ploiement-des-Entit%C3%A9s-Windows)
